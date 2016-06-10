@@ -11,3 +11,9 @@ For this I have found a module called gulp-bootstrap-configurator which seems to
 ### pretty-urls
 
 A feature that I am currently working on is to allow pretty urls. In other words, when a user creates an article it means the url will not include `.html` extension transforming `/articles/my-post.html` into `/articles/my-post/` I think this will be a handy feature as the urls are nicer.
+
+## Future Plans
+
+### Yeoman Generator
+
+It would be ideal to put this onto a Yeoman Generator, where (if possible) we could ask the developer what UI Framework they wish to use, e.g. Bootstrap, Materialise or Foundation, and then the sparky.json file is constructed based on the results.
