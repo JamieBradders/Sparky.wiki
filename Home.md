@@ -1,19 +1,33 @@
-# Welcome to the Sparky wiki!
+# Welcome to Sparky!
 
-This will change overtime but for new we can just use it as a way of tracking features, unless it becomes too much of a carry on then we can try Trello.
+Sparky is a static site generation tool that is built up of multiple Gulp tasks. The purpose of this tool is to enhance the speed of static website development. There is no GUI for Sparky and the current version of this tool is very much tailored towards developers who simply need a solution to speed up their static website development workflow.
 
-## sparky.json
+With that said let's get to it.
 
-The `sparky.json` file is intended to be a config file which works with the gulp file. Here we can specify directories for assets but I also want us to be able to define what components we want from the Bootstrap folder which is pulled from Bower.
+## Installation
 
-For this I have found a module called gulp-bootstrap-configurator which seems to work with the latest stable release of Bootstrap. Although, when BS 4 is released we may need to consider submitting a pull request to this module if support hasn't been put together in time.
+Once you have cloned the repository, fire up your terminal. Navigate to your Sparky directory and simply run `npm install`. **Note:** depending on your local setup you may be told that you do not have administration privileges if this is the case then simply run `sudo npm install`.
 
-### pretty-urls
+## Get Started
 
-A feature that I am currently working on is to allow pretty urls. In other words, when a user creates an article it means the url will not include `.html` extension transforming `/articles/my-post.html` into `/articles/my-post/` I think this will be a handy feature as the urls are nicer.
+Awesome. Now we have our Gulp Dependencies, we need to install our Bower dependencies and kick start our local server. Sparky uses a Gulp module called `gulp-webserver` this package will generate a webserver that you can use as your local environment and it also includes livereload support this means you won't have to keep refreshing your browser manually following a change to your files.
 
-## Future Plans
+To make things easier we have provided the required commands within the package.json. This means you can simply run `npm start` to kick start the environment for the first time. Now you have all of the required dependencies and a running webserver - nice work! **Note:** from this moment onwards you can just run the `gulp` command to compile assets and build the local server.
 
-### Yeoman Generator
+## Project Structure
 
-It would be ideal to put this onto a Yeoman Generator, where (if possible) we could ask the developer what UI Framework they wish to use, e.g. Bootstrap, Materialise or Foundation, and then the sparky.json file is constructed based on the results.
+More to follow...
+
+## Views
+
+Views are built using the Pug (Previously known as Jade) templating language. Pug comes with a lot of great features that it's other counterparts offer (includes, extend etc). For more information on Pug [please read the documentation](http://jade-lang.com/).
+
+More to follow... 
+
+## SCSS
+
+More to follow...
+
+## Javascript
+
+More to follow...
