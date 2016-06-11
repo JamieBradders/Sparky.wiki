@@ -18,7 +18,7 @@ To make things easier we have provided the required commands within the package.
 
 More to follow...
 
-## Views
+## Views
 
 Views are built using the Pug (Previously known as Jade) templating language. Pug comes with a lot of great features that it's other counterparts offer (includes, extend etc). For more information on Pug [please read the documentation](http://jade-lang.com/).
 
