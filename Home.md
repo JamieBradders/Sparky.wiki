@@ -6,7 +6,15 @@ With that said let's get to it.
 
 ## Installation
 
-Once you have cloned the repository, fire up your terminal. Navigate to your Sparky directory and simply run `npm install`. **Note:** depending on your local setup you may be told that you do not have administration privileges if this is the case then simply run `sudo npm install`.
+### Prerequisites
+
+There are a few dependencies that you must have installed globally before continuing:
+- Gulp
+- Bower
+- Node/NPM
+- JSPM
+
+Once you have installed all of the global dependencies and cloned the repository, fire up your terminal. Navigate to your Sparky directory and simply run `npm install && jspm install`. **Note:** depending on your local setup you may be told that you do not have administration privileges if this is the case then simply run `sudo npm install`.
 
 ## Get Started
 
