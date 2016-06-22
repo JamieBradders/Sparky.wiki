@@ -24,11 +24,6 @@ Once your node and jspm dependencies have been installed, you will need to run `
 
 Running `gulp` will compile views, articles, scripts, styles, compress images and trigger the watch command which simply watches folders within the app/ directory for any changes and kicks off the appropriate command. At the moment this does not run the live reload web server. If you use iTerm (or something similar) I would suggest opening a new tab, navigate to your project directory and then run `gulp webserver` this will trigger the web server and your browser window will open and be pointed to `localhost:3000`. Voila! Here is your site!
 
-
-## Get Started
-
-Awesome. Now we have our Gulp Dependencies, we need to install our Bower dependencies and kick start our local server. Sparky uses a Gulp module called `gulp-webserver` this package will generate a webserver that you can use as your local environment and it also includes livereload support this means you won't have to keep refreshing your browser manually following a change to your files.
-
 ## Project Structure
 
 More to follow...
